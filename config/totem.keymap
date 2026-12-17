@@ -10,7 +10,7 @@
  *
  * NAV (hold Tab)
  *          1     2     3     4     5   |   6     7     8     9     0
- *         Cmd   Opt   Ctl   Sft    `   |  Left  Down   Up  Right   '
+ *         Sft   Ctl   Opt   Cmd    `   |  Left  Down   Up  Right   '
  *     .   Del   Caps  PgUp  PgDn  Home |  End    -     =     [     ]     \
  *                .     ##     .        |  ADJ    .     .
  *
@@ -99,7 +99,7 @@
             display-name = "NAV";
             bindings = <
                      &kp N1        &kp N2        &kp N3        &kp N4        &kp N5            &kp N6        &kp N7        &kp N8        &kp N9        &kp N0
-                     &kp LGUI      &kp LALT      &kp LCTRL     &kp LSHFT     &kp GRAVE         &kp LEFT      &kp DOWN      &kp UP        &kp RIGHT     &kp SQT
+                     &kp LSHFT     &kp LCTRL     &kp LALT      &kp LGUI      &kp GRAVE         &kp LEFT      &kp DOWN      &kp UP        &kp RIGHT     &kp SQT
         &trans       &kp DEL       &kp CAPS      &kp PG_UP     &kp PG_DN     &kp HOME          &kp END       &kp MINUS     &kp EQUAL     &kp LBKT      &kp RBKT      &kp BSLH
                                                  &trans        &trans        &trans            &mo ADJ       &trans        &trans
             >;

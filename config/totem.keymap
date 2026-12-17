@@ -12,7 +12,7 @@
  * NAV (hold Tab)
  *          1     2     3     4     5   |   6     7     8     9     0
  *         Sft   Ctl   Opt   Cmd    `   |  Left  Down   Up  Right   '
- *     .   Del   Caps  PgUp  PgDn  Home |  End    -     =     [     ]     \
+ *     .   Del  CapsW  PgUp  PgDn  Home |  End    -     =     [     ]     \
  *                .     ##     .        |  ADJ    .     .
  *
  * SYM (hold ')  - brackets: open on left hand, close on right hand
@@ -27,6 +27,8 @@
  *     .    .   BTprev Play  Bri-  Bri+   |   .    F1    F2    F3   F10    .
  *
  * Bat / Conn: blink the XIAO LED to show battery level / Bluetooth status
+ *
+ * CapsW = Caps Word: uppercase letters until space/punctuation (use in English mode)
  *
  * Combo: J + K = Esc
  */
@@ -105,7 +107,7 @@
             bindings = <
                      &kp N1        &kp N2        &kp N3        &kp N4        &kp N5            &kp N6        &kp N7        &kp N8        &kp N9        &kp N0
                      &kp LSHFT     &kp LCTRL     &kp LALT      &kp LGUI      &kp GRAVE         &kp LEFT      &kp DOWN      &kp UP        &kp RIGHT     &kp SQT
-        &trans       &kp DEL       &kp CAPS      &kp PG_UP     &kp PG_DN     &kp HOME          &kp END       &kp MINUS     &kp EQUAL     &kp LBKT      &kp RBKT      &kp BSLH
+        &trans       &kp DEL       &caps_word    &kp PG_UP     &kp PG_DN     &kp HOME          &kp END       &kp MINUS     &kp EQUAL     &kp LBKT      &kp RBKT      &kp BSLH
                                                  &trans        &trans        &trans            &mo ADJ       &trans        &trans
             >;
         };

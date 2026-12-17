@@ -5,11 +5,12 @@
  */
 
 #include <dt-bindings/zmk/matrix_transform.h>
+#include <physical_layouts.dtsi>
 
 / {
     chosen {
         zmk,kscan = &kscan0;
-        zmk,matrix_transform = &default_transform;
+        zmk,physical-layout = &default_layout;
     };
 
     default_transform: keymap_transform_0 {
@@ -29,9 +30,55 @@
     };
 
 
+    default_layout: default_layout {
+        compatible = "zmk,physical-layout";
+        display-name = "Default";
+        transform = <&default_transform>;
+        kscan = <&kscan0>;
+
+        keys  //                     w   h     x     y     rot    rx    ry
+            = <&key_physical_attrs  97  92    73   143 (-1000)   122   189>
+            , <&key_physical_attrs  97  92   186    57  (-400)   234   103>
+            , <&key_physical_attrs  97  92   300     0       0     0     0>
+            , <&key_physical_attrs  97  92   400    47       0     0     0>
+            , <&key_physical_attrs  97  92   500    62       0     0     0>
+            , <&key_physical_attrs  97  92   820    62       0     0     0>
+            , <&key_physical_attrs  97  92   920    47       0     0     0>
+            , <&key_physical_attrs  97  92  1020     0       0     0     0>
+            , <&key_physical_attrs  97  92  1135    57     400  1183   103>
+            , <&key_physical_attrs  97  92  1247   143    1000  1296   189>
+            , <&key_physical_attrs  97  92    90   236 (-1000)   138   282>
+            , <&key_physical_attrs  97  92   192   151  (-400)   241   197>
+            , <&key_physical_attrs  97  92   300    94       0     0     0>
+            , <&key_physical_attrs  97  92   400   142       0     0     0>
+            , <&key_physical_attrs  97  92   500   156       0     0     0>
+            , <&key_physical_attrs  97  92   820   156       0     0     0>
+            , <&key_physical_attrs  97  92   920   142       0     0     0>
+            , <&key_physical_attrs  97  92  1020    94       0     0     0>
+            , <&key_physical_attrs  97  92  1128   151     400  1176   197>
+            , <&key_physical_attrs  97  92  1231   236    1000  1279   282>
+            , <&key_physical_attrs  97  92     0   305 (-1000)    48   351>
+            , <&key_physical_attrs  97  92   106   329 (-1000)   155   375>
+            , <&key_physical_attrs  97  92   199   245  (-400)   247   291>
+            , <&key_physical_attrs  97  92   300   189       0     0     0>
+            , <&key_physical_attrs  97  92   400   236       0     0     0>
+            , <&key_physical_attrs  97  92   500   251       0     0     0>
+            , <&key_physical_attrs  97  92   820   251       0     0     0>
+            , <&key_physical_attrs  97  92   920   236       0     0     0>
+            , <&key_physical_attrs  97  92  1020   189       0     0     0>
+            , <&key_physical_attrs  97  92  1121   245     400  1170   291>
+            , <&key_physical_attrs  97  92  1214   329    1000  1263   375>
+            , <&key_physical_attrs  97  92  1320   305    1000  1369   351>
+            , <&key_physical_attrs  97  92   372   351       0     0     0>
+            , <&key_physical_attrs  97  92   483   366    1500   531   412>
+            , <&key_physical_attrs  97  92   585   409    3000   634   455>
+            , <&key_physical_attrs  97  92   735   409 (-3000)   784   455>
+            , <&key_physical_attrs  97  92   837   366 (-1500)   886   412>
+            , <&key_physical_attrs  97  92   948   351       0     0     0>;
+    };
+
     kscan0: kscan_0 {
         compatible = "zmk,kscan-gpio-matrix";
-        label = "KSCAN";
         
         diode-direction = "col2row"; 
         row-gpios
